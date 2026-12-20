@@ -1,0 +1,49 @@
+{
+  "fields": [
+    {
+      "id": "field_1",
+      "name": "Field A - Cotton",
+      "crop": "Cotton",
+      "acres": 4.0,
+      "soil_type": "Silt Loam",
+      "kc_value": 1.15,
+      "wilting_point": 14.0,
+      "min_safe": 26.0,
+      "max_safe": 33.0,
+      "m3_per_1pct": 15.0,
+      "current_moisture": 24.5,
+      "moisture_source": "manual_override",
+      "last_updated": "2026-12-20T22:54:03+05:00"
+    },
+    {
+      "id": "field_2",
+      "name": "Field B - Wheat",
+      "crop": "Wheat",
+      "acres": 3.0,
+      "soil_type": "Sandy Loam",
+      "kc_value": 1.15,
+      "wilting_point": 10.0,
+      "min_safe": 22.0,
+      "max_safe": 27.0,
+      "m3_per_1pct": 12.0,
+      "current_moisture": 35.0,
+      "moisture_source": "manual_init",
+      "last_updated": "2026-12-20T22:53:42+05:00"
+    },
+    {
+      "id": "field_3",
+      "name": "Field C - Sugarcane",
+      "crop": "Sugarcane",
+      "acres": 3.0,
+      "soil_type": "Clay Loam",
+      "kc_value": 1.25,
+      "wilting_point": 18.0,
+      "min_safe": 30.0,
+      "max_safe": 38.0,
+      "m3_per_1pct": 20.0,
+      "current_moisture": 28.2,
+      "moisture_source": "manual_init",
+      "last_updated": "2026-12-20T22:55:11+05:00"
+    }
+  ]
+}

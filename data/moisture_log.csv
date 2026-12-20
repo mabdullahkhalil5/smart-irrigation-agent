@@ -1,0 +1,2 @@
+timestamp,field_id,field_name,old_moisture,new_moisture,source,note
+2026-12-20 22:54,field_1,Field A - Cotton,22.0,24.5,manual_override,Probe check

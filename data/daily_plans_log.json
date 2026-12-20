@@ -1,0 +1,103 @@
+[
+  {
+    "date": "2026-12-20",
+    "generated_at": "2026-12-20T22:55:13+05:00",
+    "weather_mode": "live",
+    "daily_et0_mm": 1.9,
+    "daily_rain_mm": 0.0,
+    "selected_plan": "Utility-Based A*",
+    "fields": [
+      {
+        "id": "field_1",
+        "name": "Field A - Cotton",
+        "crop": "Cotton",
+        "moisture": 24.5,
+        "source": "manual_override",
+        "urgency": "NEEDS WATER NOW"
+      },
+      {
+        "id": "field_2",
+        "name": "Field B - Wheat",
+        "crop": "Wheat",
+        "moisture": 35.0,
+        "source": "manual_init",
+        "urgency": "SAFE"
+      },
+      {
+        "id": "field_3",
+        "name": "Field C - Sugarcane",
+        "crop": "Sugarcane",
+        "moisture": 28.2,
+        "source": "manual_init",
+        "urgency": "NEEDS WATER NOW"
+      }
+    ],
+    "plans": [
+      {
+        "name": "Uniform-Cost Search",
+        "water_m3": 0.0,
+        "sources": [],
+        "cost_pkr": 382.25,
+        "stress_penalty": 2548.27,
+        "nodes_expanded": 18,
+        "is_selected": false
+      },
+      {
+        "name": "Greedy Best-First",
+        "water_m3": 180.0,
+        "sources": [
+          "Tube-Well (Off-Peak)"
+        ],
+        "cost_pkr": 924.96,
+        "stress_penalty": 1006.42,
+        "nodes_expanded": 20,
+        "is_selected": false
+      },
+      {
+        "name": "Simple Reflex",
+        "water_m3": 240.0,
+        "sources": [
+          "Tube-Well (Off-Peak)"
+        ],
+        "cost_pkr": 1174.68,
+        "stress_penalty": 951.19,
+        "nodes_expanded": 8,
+        "is_selected": false
+      },
+      {
+        "name": "Utility-Based A*",
+        "water_m3": 240.0,
+        "sources": [
+          "Tube-Well (Off-Peak)"
+        ],
+        "cost_pkr": 1320.53,
+        "stress_penalty": 1923.61,
+        "nodes_expanded": 517,
+        "schedule": [
+          {
+            "step": 1,
+            "time_pkt": "2026-12-20 22:55",
+            "field_id": "field_1",
+            "field_name": "Field A - Cotton",
+            "water_m3": 60.0,
+            "source": "Tube-Well (Off-Peak)",
+            "rate_pkr_m3": 4.3,
+            "cost_pkr": 258.0
+          },
+          {
+            "step": 7,
+            "time_pkt": "2026-12-22 10:55",
+            "field_id": "field_1",
+            "field_name": "Field A - Cotton",
+            "water_m3": 180.0,
+            "source": "Tube-Well (Off-Peak)",
+            "rate_pkr_m3": 4.3,
+            "cost_pkr": 774.0
+          }
+        ],
+        "is_selected": true
+      }
+    ],
+    "actions_logged": []
+  }
+]

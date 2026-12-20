@@ -1,0 +1,3 @@
+timestamp,date,field_id,field_name,crop,water_m3,source,rate_pkr_m3,cost_pkr,moisture_before,moisture_after
+2026-12-20 22:54,2026-12-20,field_3,Field C - Sugarcane,Sugarcane,120.0,Tube-Well (Off-Peak),4.3,516.0,18.0,23.1
+2026-12-20 22:55,2026-12-20,field_3,Field C - Sugarcane,Sugarcane,120.0,Tube-Well (Off-Peak),4.3,516.0,23.1,28.2
