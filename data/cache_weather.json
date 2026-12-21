@@ -1,7 +1,7 @@
 {
   "latitude": 30.123022,
   "longitude": 71.49533,
-  "generationtime_ms": 0.14209747314453125,
+  "generationtime_ms": 0.08785724639892578,
   "utc_offset_seconds": 18000,
   "timezone": "Asia/Karachi",
   "timezone_abbreviation": "GMT+5",
@@ -265,5 +265,5 @@
       0.0
     ]
   },
-  "fetched_at": "2026-12-21T07:29:50+05:00"
+  "fetched_at": "2026-12-21T08:22:24+05:00"
 }
