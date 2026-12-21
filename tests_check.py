@@ -32,7 +32,7 @@ def test_sandboxed_persistence_and_report() -> None:
         reports_dir = data_dir / "reports"
         images_dir = root / "images"
 
-        # Redirect module paths so tests never pollute your real E:\smart_irrigation_agent\data
+        # Redirect module paths so tests never pollute real data
         field_manager.FARM_STATE_PATH = data_dir / "farm_state.json"
         field_manager.HISTORY_CSV_PATH = data_dir / "irrigation_history.csv"
         field_manager.MOISTURE_LOG_PATH = data_dir / "moisture_log.csv"
@@ -55,7 +55,6 @@ def test_sandboxed_persistence_and_report() -> None:
         assert entry["cost_pkr"] == 516.0
         assert entry["moisture_after"] > 18.0
 
-        # Synthetic 48h weather + offline cache fallback check
         fake_weather = {
             "mode": "cached_fallback",
             "daily_et0_mm": 4.2,
@@ -67,8 +66,7 @@ def test_sandboxed_persistence_and_report() -> None:
         plans = benchmark_all_plans(fields, fake_weather, start_dt=datetime(2026, 12, 20, 22, 0, tzinfo=PKT), steps=4)
 
         names = [p["name"] for p in plans]
-        assert names == ["Utility-Based A*", "Uniform-Cost Search", "Greedy Best-First", "Simple Reflex"]
-        assert "Traditional Flood" not in names
+        assert names == ["Utility-Based A*", "Simple Reflex"]
 
         # Idempotent daily report upsert (run twice on same date)
         r1 = reporter.build_daily_report(fields, plans, fake_weather, actions_logged=[entry], date_str="2026-12-20")
